@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
     <!-- Build stamp for the footer's "Check for updates" button: change this value on every rebuild of this page. -->
-    <meta name="build-stamp" content="hub-2026-11-29-2337" />
+    <meta name="build-stamp" content="hub-2026-11-30-1216" />
     <meta name="description" content="Read the whole Bible free online (World English Bible, Jesus's words in red), plus devotionals, everyday tools, and simple games — all free, all public domain." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://jesuslovestyler.com/" />
@@ -484,9 +484,7 @@
           <a class="bible-btn" href="https://jesuslovestyler.github.io/World-English-Bible/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>Read the Bible</a>
         </div>
         <div class="share-row">
-          <button class="share-btn" type="button"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m7 8 5-5 5 5"/><path d="M5 13v6a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-6"/></svg>Share this site</button>
           <a class="about-btn" href="https://jesuslovestyler.github.io/About/"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>About this site</a>
-          <span class="share-status" role="status" aria-live="polite"></span>
         </div>
       </section>
       </div>
@@ -698,6 +696,9 @@
             <a class="link" href="https://jesuslovestyler.github.io/Synthesizer/" data-search="synthesizer synth keyboard piano music play instrument keys">
               <span class="link-name">Synthesizer</span><span class="link-description">A playable keyboard synth — make a little music right in your browser.</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
             </a>
+            <a class="link" href="https://jesuslovestyler.github.io/Psalm-Pad/" data-search="psalm pad kaossilator touch pad looper loops drums bass music instrument play psalm">
+              <span class="link-name">Psalm Pad</span><span class="link-description">A touch pad in the Kaossilator style — drums, bass, and melody under your finger, with a looper to build and save your loops. Dedicated to Jesus.</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </a>
             <a class="link" href="https://jesuslovestyler.github.io/Drum-machine/" data-search="drum machine beat rhythm drums music sequencer pattern">
               <span class="link-name">Drum Machine</span><span class="link-description">Build a beat step by step, with every drum synthesized live.</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
             </a>
@@ -870,7 +871,7 @@
       </div>
 
       <footer>
-        <span>106 destinations</span>
+        <span>107 destinations</span>
         <span id="visit-count" hidden><span id="visit-count-num"></span> visits</span>
         <span>Last checked October 17, 2026</span>
         <span class="footer-actions">
@@ -887,8 +888,6 @@
           <a class="footer-link" href="https://jesuslovestyler.github.io/About/">About this site</a>
           <button class="update-btn" id="update-check" type="button"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 4v6h-6"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>Check for updates</button>
           <span class="update-status" id="update-status" role="status" aria-live="polite"></span>
-          <button class="share-btn" type="button"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m7 8 5-5 5 5"/><path d="M5 13v6a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-6"/></svg>Share this site</button>
-          <span class="share-status" role="status" aria-live="polite"></span>
         </span>
       </footer>
     </main>
@@ -944,65 +943,6 @@
         });
 
         applyFilters();
-      })();
-    </script>
-    <script>
-      (function () {
-        var SHARE_TITLE = 'Jesus Loves Tyler';
-        var SHARE_URL = 'https://jesuslovestyler.com/';
-
-        function showCopied(status) {
-          if (!status) return;
-          status.textContent = 'Link copied';
-          status.classList.add('visible');
-          setTimeout(function () {
-            status.classList.remove('visible');
-            status.textContent = '';
-          }, 2600);
-        }
-
-        function copyFallback(status) {
-          var area = document.createElement('textarea');
-          area.value = SHARE_URL;
-          area.setAttribute('readonly', '');
-          area.style.position = 'absolute';
-          area.style.left = '-9999px';
-          document.body.appendChild(area);
-          area.select();
-          try {
-            document.execCommand('copy');
-            showCopied(status);
-          } catch (err) {
-            /* Clipboard unavailable; nothing more to do. */
-          }
-          document.body.removeChild(area);
-        }
-
-        function copyLink(status) {
-          if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
-            navigator.clipboard.writeText(SHARE_URL).then(function () {
-              showCopied(status);
-            }, function () {
-              copyFallback(status);
-            });
-          } else {
-            copyFallback(status);
-          }
-        }
-
-        Array.prototype.slice.call(document.querySelectorAll('.share-btn')).forEach(function (button) {
-          button.addEventListener('click', function () {
-            var wrap = button.parentElement;
-            var status = wrap ? wrap.querySelector('.share-status') : null;
-            if (typeof navigator.share === 'function') {
-              navigator.share({ title: SHARE_TITLE, url: SHARE_URL }).catch(function () {
-                /* Visitor dismissed the share sheet; nothing to do. */
-              });
-            } else {
-              copyLink(status);
-            }
-          });
-        });
       })();
     </script>
     <script>
